@@ -1,0 +1,19 @@
+Return-Path: sarah.mitchell.ceo@freemail.example
+Received: from mail.sender.example (mail.sender.example [102.89.34.11]) by
+ mx.northwind.example with ESMTPS id 4X2k9; Thu, 10 Dec 2026 16:22:03 +0000
+Authentication-Results: mx.northwind.example; spf=pass
+ smtp.mailfrom=freemail.example; dkim=pass header.d=freemail.example;
+ dmarc=pass header.from=freemail.example
+From: "Sarah Mitchell (CEO) sarah.mitchell@northwind.example"
+ <sarah.mitchell.ceo@freemail.example>
+To: edwin@northwind.example
+Subject: Quick favour - are you at your desk?
+Date: Thu, 10 Dec 2026 16:22:03 +0000
+Message-ID: <bec-77@freemail.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi, I'm in a meeting and need you to buy 5 Apple gift card vouchers for a cli=
+ent urgently. Send me the codes immediately and I'll arrange the payment refu=
+nd later. Keep this between us.

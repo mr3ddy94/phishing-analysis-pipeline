@@ -1,0 +1,37 @@
+Return-Path: news@contoso.example
+Received: from mail.sender.example (mail.sender.example [209.85.220.41]) by
+ mx.northwind.example with ESMTPS id 4X2k9; Mon, 07 Dec 2026 09:00:00 +0000
+Authentication-Results: mx.northwind.example; spf=pass
+ smtp.mailfrom=contoso.example; dkim=pass header.d=contoso.example; dmarc=pass
+ header.from=contoso.example
+From: Contoso Updates <news@contoso.example>
+To: edwin@northwind.example
+Subject: Your December product update
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <news-20261207@contoso.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============3833680837564965680=="
+
+--===============3833680837564965680==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hi Edwin,
+
+Here is what's new this month: faster exports and a new reporting view.
+
+Read more: https://www.contoso.example/blog/december-update
+
+The Contoso team
+
+--===============3833680837564965680==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Hi Edwin,</p><p>Here is what's new this month: faster exports and a new re=
+porting view.</p><p><a href=3D"https://www.contoso.example/blog/december-upda=
+te">Read the full update</a></p><p>The Contoso team</p>
+
+--===============3833680837564965680==--
