@@ -16,6 +16,7 @@ def to_json(result: dict) -> str:
 
 def to_markdown(r: dict) -> str:
     m, s, a, i = r["message"], r["summary"], r["authentication"], r["iocs"]
+    dkim_d = f" (d={a['dkim_domain']})" if a["dkim_domain"] else ""
     lines = [
         f"# Phishing Triage Report - {s['verdict'].upper()} ({s['score']}/100)",
         "",
@@ -35,7 +36,7 @@ def to_markdown(r: dict) -> str:
         f"| Relay hops | {m['hops']} |",
         "",
         "## Authentication",
-        f"SPF: **{a['spf']}** | DKIM: **{a['dkim']}**{f' (d={a['dkim_domain']})' if a['dkim_domain'] else ''} | DMARC: **{a['dmarc']}**",
+        f"SPF: **{a['spf']}** | DKIM: **{a['dkim']}**{dkim_d} | DMARC: **{a['dmarc']}**",
         "",
         "## Findings",
     ]
